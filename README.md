@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # 🔍 PHÁT HIỆN GIAO DỊCH GIAN LẬN DỰA TRÊN MẠNG NEURAL ĐỒ THỊ
 
@@ -56,39 +56,8 @@ Gian lận tài chính gây thiệt hại hàng tỷ USD mỗi năm. Các phươ
 
 ## 🏗️ Kiến trúc tổng thể
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                    PIPELINE TỔNG QUÁT                          │
-├─────────────────────────────────────────────────────────────────┤
-│                                                                 │
-│  ┌──────────┐    ┌──────────────┐    ┌───────────────────┐     │
-│  │ Raw Data │───▶│ Tiền xử lý   │───▶│ Feature Eng.      │     │
-│  │ (CSV)    │    │ Missing/Encode│    │ Tabular + Graph   │     │
-│  └──────────┘    └──────────────┘    └─────────┬─────────┘     │
-│                                                 │               │
-│                    ┌────────────────────────────┼────────┐      │
-│                    ▼                            ▼        ▼      │
-│           ┌──────────────┐          ┌──────────────────────┐   │
-│           │ ML Baseline  │          │   Graph Construction  │   │
-│           │ DT/RF/XGB/   │          │   Neo4j / NetworkX /  │   │
-│           │ LGBM/KNN/NB  │          │   PyG HeteroData      │   │
-│           └──────┬───────┘          └──────────┬───────────┘   │
-│                  │                             │               │
-│                  │                    ┌────────┴────────┐      │
-│                  │                    ▼                 ▼      │
-│                  │            ┌────────────┐   ┌────────────┐ │
-│                  │            │ GNN Models │   │ Graph Feat. │ │
-│                  │            │ GCN/GAT/   │   │ PageRank/   │ │
-│                  │            │ GIN/SAGE   │   │ Louvain/... │ │
-│                  │            └─────┬──────┘   └──────┬─────┘ │
-│                  │                  │                  │       │
-│                  ▼                  ▼                  ▼       │
-│           ┌─────────────────────────────────────────────────┐  │
-│           │          ĐÁNH GIÁ & SO SÁNH                     │  │
-│           │   Precision / Recall / F1 / AUC-ROC / AUC-PR   │  │
-│           └─────────────────────────────────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
-```
+![alt text](mermaid-diagram-2026-05-12-151038.png)
+
 
 ---
 
@@ -414,16 +383,13 @@ jupyter notebook notebooks/06_GNN_Training_Colab.ipynb        # Khuyến nghị 
 
 | Vai trò | Thông tin |
 |---------|-----------|
-| **Sinh viên thực hiện** | Võ Anh Tuấn |
+| **Sinh viên thực hiện** | Trần Mỹ Yên và Võ Anh Tuấn |
 | **Đề tài** | Phát hiện giao dịch gian lận dựa trên mạng Neural đồ thị |
 
 ---
 
 <div align="center">
 
-**⭐ Nếu project hữu ích, hãy cho một star!**
-
-*Khóa luận tốt nghiệp — 2025*
+*Khóa luận tốt nghiệp — 2026*
 
 </div>
-]]>
