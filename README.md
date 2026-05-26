@@ -67,7 +67,6 @@ Gian lận tài chính gây thiệt hại hàng tỷ USD mỗi năm. Các phươ
 gnn-fraud-detection/
 │
 ├── 📄 README.md                          # Tài liệu tổng quan (file này)
-├── 📄 link_dataset.txt                   # Links tải dataset
 │
 ├── 📂 gnn_fraud_detection_p2p/           # ═══ DATASET 1: P2P ═══
 │   ├── p2p_eda.ipynb                     # Phân tích khám phá dữ liệu
@@ -75,7 +74,7 @@ gnn-fraud-detection/
 │
 ├── 📂 gnn_fraud_detection_elliptic/      # ═══ DATASET 2: ELLIPTIC ═══
 │   ├── data/elliptic/                    # Dữ liệu Elliptic Bitcoin
-│   ├── elliptic_project.ipynb.ipynb      # Pipeline GNN (GCN, GAT, GIN)
+│   ├── elliptic_project.ipynb            # Pipeline GNN (GCN, GAT, GIN)
 │   └── ml_baseline_notebook.ipynb        # Baseline ML (7 mô hình × 3 kịch bản)
 │
 └── 📂 gnn_fraud_detection_ieee/          # ═══ DATASET 3: IEEE-CIS ═══
